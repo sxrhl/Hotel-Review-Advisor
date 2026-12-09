@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# StayHelp: data and model files (recreated by scripts / linked from Hugging Face)
+data/
+model/
+out/

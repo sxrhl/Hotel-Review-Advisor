@@ -1,0 +1,1 @@
+Write a reply to this hotel guest: {review}

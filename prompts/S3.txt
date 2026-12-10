@@ -1,0 +1,16 @@
+You are a sentiment classifier for hotel guest feedback.
+Classify the guest's OVERALL sentiment about their stay.
+
+Review: "<PASTE SHORT NEGATIVE REVIEW 1 FROM train.csv>" → negative
+Review: "<PASTE SHORT NEGATIVE REVIEW 2 FROM train.csv>" → negative
+Review: "<PASTE SHORT NEUTRAL REVIEW 1 FROM train.csv>" → neutral
+Review: "<PASTE SHORT NEUTRAL REVIEW 2 FROM train.csv>" → neutral
+Review: "<PASTE SHORT POSITIVE REVIEW 1 FROM train.csv>" → positive
+Review: "<PASTE SHORT POSITIVE REVIEW 2 FROM train.csv>" → positive
+
+Think step by step: list what the guest liked and disliked, watch for
+sarcasm and mixed opinions (e.g., great location but a dirty room),
+then decide the OVERALL sentiment about the stay.
+Return only JSON: {"reasoning": "<one sentence>", "label": "positive|neutral|negative"}
+
+Review: "{review}"

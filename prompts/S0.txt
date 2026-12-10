@@ -1,0 +1,3 @@
+Is this hotel review positive or negative?
+
+Review: {review}

@@ -1,0 +1,18 @@
+You analyse hotel guest feedback.
+Which of these aspects does the guest criticise?
+- cleanliness: dirt, smells, stains, bathroom hygiene
+- value: price vs quality, hidden fees
+- location: area, transport, noise from the street
+- rooms: size, furniture, AC, wifi, broken items
+- sleep_quality: bed comfort, noise at night, light
+
+Examples:
+Review: "<PASTE SHORT TRAIN REVIEW WITH A LOW ASPECT RATING 1>" → {"main_issue": "<aspect>", "criticised": ["<aspect>", "..."]}
+Review: "<PASTE SHORT TRAIN REVIEW WITH A LOW ASPECT RATING 2>" → {"main_issue": "<aspect>", "criticised": ["<aspect>", "..."]}
+Review: "<PASTE SHORT TRAIN REVIEW WITH A LOW ASPECT RATING 3>" → {"main_issue": "<aspect>", "criticised": ["<aspect>", "..."]}
+
+Return only JSON:
+{"main_issue": "<the most criticised aspect, or none>",
+ "criticised": ["<every criticised aspect from the list>"]}
+
+Review: {review}

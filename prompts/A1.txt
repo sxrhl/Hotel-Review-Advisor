@@ -1,0 +1,9 @@
+You analyse hotel guest feedback.
+Which of these aspects does the guest criticise?
+cleanliness, value, location, rooms, sleep_quality
+
+Return only JSON:
+{"main_issue": "<the most criticised aspect, or none>",
+ "criticised": ["<every criticised aspect from the list>"]}
+
+Review: {review}

@@ -1,0 +1,12 @@
+You are a sentiment classifier for hotel guest feedback.
+Classify the guest's OVERALL sentiment about their stay.
+Only return a single word: positive, negative, or neutral.
+
+Review: "<PASTE SHORT NEGATIVE REVIEW 1 FROM train.csv>" → negative
+Review: "<PASTE SHORT NEGATIVE REVIEW 2 FROM train.csv>" → negative
+Review: "<PASTE SHORT NEUTRAL REVIEW 1 FROM train.csv>" → neutral
+Review: "<PASTE SHORT NEUTRAL REVIEW 2 FROM train.csv>" → neutral
+Review: "<PASTE SHORT POSITIVE REVIEW 1 FROM train.csv>" → positive
+Review: "<PASTE SHORT POSITIVE REVIEW 2 FROM train.csv>" → positive
+
+Review: "{review}" →

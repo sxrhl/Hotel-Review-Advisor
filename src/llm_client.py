@@ -12,7 +12,7 @@ client = OpenAI(api_key=os.environ["LLM_API_KEY"], base_url=os.environ["LLM_BASE
                 max_retries=2, timeout=120)                     # give up on a call after 2 minutes, retry twice
 MODEL = os.environ["LLM_MODEL"]                               # record the exact name in the report
 PAUSE_SECONDS = float(os.getenv("LLM_PAUSE_SECONDS", "0"))    # wait between calls to respect free-tier rate limits
-MAX_TOKENS = 300   # every answer is short; the cap stops a small model from looping forever
+MAX_TOKENS = int(os.getenv("LLM_MAX_TOKENS", "300"))   # answer length cap; stops a small model from looping forever
 
 
 def ask(prompt: str) -> str:

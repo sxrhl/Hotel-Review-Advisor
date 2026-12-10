@@ -1,0 +1,6 @@
+method,accuracy,macro_f1,unparsable_%
+S0,0.0,0.0,100.0
+S1,0.85,0.748,0.0
+S2,0.87,0.751,0.0
+S3,0.84,0.726,0.0
+Fine-tuned DistilBERT,0.88,0.816,0.0

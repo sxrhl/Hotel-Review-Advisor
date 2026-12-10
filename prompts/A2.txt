@@ -7,9 +7,9 @@ Which of these aspects does the guest criticise?
 - sleep_quality: bed comfort, noise at night, light
 
 Examples:
-Review: "<PASTE SHORT TRAIN REVIEW WITH A LOW ASPECT RATING 1>" → {"main_issue": "<aspect>", "criticised": ["<aspect>", "..."]}
-Review: "<PASTE SHORT TRAIN REVIEW WITH A LOW ASPECT RATING 2>" → {"main_issue": "<aspect>", "criticised": ["<aspect>", "..."]}
-Review: "<PASTE SHORT TRAIN REVIEW WITH A LOW ASPECT RATING 3>" → {"main_issue": "<aspect>", "criticised": ["<aspect>", "..."]}
+Review: "Bad experience at this hotel - I was totally dissapointed with this hotel. The room was dirty and can't even think in stepping on the carpet. I've stayed in this kind of hotels in different cities and never had a room like this." → {"main_issue": "cleanliness", "criticised": ["cleanliness"]}
+Review: "Deception - The price is too high comparing to the quality of the room! People at front desk are so rude! Everything in this hotel is poor quality!! Terrible terrible terrible terrible I will never come back!!!!!" → {"main_issue": "value", "criticised": ["value", "rooms"]}
+Review: "Good location, poor room - The location is good - close to the beach and SeaWorld. The pool is nice. But our room was dark and humid. This room needed fresh air, but the AC was very noisy. Generally, the resort looked a bit run down. We would not recommend this resort to friends." → {"main_issue": "rooms", "criticised": ["rooms", "sleep_quality"]}
 
 Return only JSON:
 {"main_issue": "<the most criticised aspect, or none>",

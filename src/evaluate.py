@@ -39,8 +39,11 @@ if __name__ == "__main__":
     for version in ["S0", "S1", "S2", "S3"]:
         df = pd.read_csv(f"results/llm_outputs/{version}.csv")
         rows.append(score_sentiment(version, df["sentiment"], df["raw_output"].map(parse_label)))
+    # Score the fine-tuned model on exactly the reviews the S prompts saw
     ft = pd.read_csv("results/finetuned_test_200.csv")
+    ft = ft[ft["text"].isin(df["text"])]
     rows.append(score_sentiment("Fine-tuned DistilBERT", ft["sentiment"], ft["pred"]))
+    print(f"Sentiment comparison on {len(ft)} reviews")
     table = pd.DataFrame(rows)
     table.to_csv("results/E1_comparison.csv", index=False)
     print(table.to_string(index=False))

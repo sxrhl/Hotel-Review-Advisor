@@ -2,11 +2,11 @@ You are a sentiment classifier for hotel guest feedback.
 Classify the guest's OVERALL sentiment about their stay.
 Only return a single word: positive, negative, or neutral.
 
-Review: "<PASTE SHORT NEGATIVE REVIEW 1 FROM train.csv>" → negative
-Review: "<PASTE SHORT NEGATIVE REVIEW 2 FROM train.csv>" → negative
-Review: "<PASTE SHORT NEUTRAL REVIEW 1 FROM train.csv>" → neutral
-Review: "<PASTE SHORT NEUTRAL REVIEW 2 FROM train.csv>" → neutral
-Review: "<PASTE SHORT POSITIVE REVIEW 1 FROM train.csv>" → positive
-Review: "<PASTE SHORT POSITIVE REVIEW 2 FROM train.csv>" → positive
+Review: "The worse experience I ever had - I had the worse experience , rooms were not comfortable , bad smell, bed and sheets were not in a good condition" → negative
+Review: "unhappy - My room was missing trash cans blow dryer coffee pot and towels and i paid 60.38 for the night i was very unhappy." → negative
+Review: "Good basic - Clean room, well supplied. The pillows were too soft and not very many TV channels. Several restaurants close by, but avoid the Hibachi Grill next door. Nothing special, but a good basic room for a reasonable price." → neutral
+Review: "good location but lacking in amenities - This hotel is located very conveniently in downtown Chicago. Staff at front desk were also very helpful. But the bed was as hard as a rock and they are stingy with towels. Shower head was awful. No pay-per-view movies available." → neutral
+Review: "Great Location & Awesome Staff - The staff was super helpful! The room was clean. Great location. Different options at breakfast every morning. Couldn't really ask for more." → positive
+Review: "Great Location - Stayed here for two nights in April, uneventful and happy with everything apart from having to pay to park my car. Staff were very courteous, the room was clean and the bed comfortable." → positive
 
 Review: "{review}" →
